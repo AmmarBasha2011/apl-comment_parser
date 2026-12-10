@@ -3,7 +3,7 @@
  "package": "comment_parser",
  "version": "1.0.0",
  "title": "مكتبة comment_parser للغة APL",
- "description": "مكتبة comment_parser للغة APL. كلمات عربية للغة APL تلف حزمة comment_parser.",
+ "description": "استخراج التعليقات من ملفات الكود بأسماء عربية: لبايثون وJavaScript وGo.",
  "entry": "comment_parser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
